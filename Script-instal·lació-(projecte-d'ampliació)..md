@@ -1,6 +1,7 @@
 # Amb aquesta linea es mes que suficient per a instal.lar les tecnologies.
-
-``sudo apt install slapd && sudo apt install apache2 -y
+```shell
+sudo apt install slapd && sudo apt install apache2 -y
+```
 
 #!/bin/bash
 
