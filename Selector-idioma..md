@@ -1,11 +1,11 @@
-# --------------------------------------------------------------------------------------------------# 
-Aquest és un exemple d'HTML corrent sobre markdown.El codi a baix es troba en text pla pel fet que no és possible documentar de manera nativa amb Mark Down llenguatges de marcat.
-# --------------------------------------------------------------------------------------------------# 
+###------------------------------------------------<br>
+Aquest és un exemple d'HTML corrent sobre markdown.El codi a baix es troba en text pla pel fet que no és possible documentar de manera nativa amb Mark Down llenguatges de marcat.<br>
+###------------------------------------------------<br>
 | Selector d'Idiomes |
 |:---:|
 | [![València](valencia.png)](index_valencia.html) |
 
-# --------------------------------------------------------------------------------------------------# 
+###------------------------------------------------<br>
 <div class="position-fixed top-0 start-0 p-3" style="max-width: 200px;">
   <div class="bg-white border border-black p-3" style="border-radius: 5px;">
     <h1 class="mb-4 text-center">Selector d'Idiomes</h1>
@@ -19,8 +19,10 @@ Aquest és un exemple d'HTML corrent sobre markdown.El codi a baix es troba en t
     </div>
   </div>
 </div>
-# --------------------------------------------------------------------------------------------------# 
-Resultat:
+
+<br>
+###------------------------------------------------ <br>
+# Resultat:
 
 ![image](https://github.com/xusepmir/ASIXJOSEP/assets/74268315/3593b74a-4403-46db-b047-2a9c1633fea7)
 
