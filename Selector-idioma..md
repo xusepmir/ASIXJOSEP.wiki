@@ -1,3 +1,6 @@
+| Selector d'Idiomes |
+|:---:|
+| [![València](valencia.png)](index_valencia.html) |
 
 
 <div class="position-fixed top-0 start-0 p-3" style="max-width: 200px;">
@@ -14,4 +17,5 @@
   </div>
 </div>
 
+![image](https://github.com/xusepmir/ASIXJOSEP/assets/74268315/3593b74a-4403-46db-b047-2a9c1633fea7)
 
