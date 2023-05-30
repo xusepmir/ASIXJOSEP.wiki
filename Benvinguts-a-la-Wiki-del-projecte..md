@@ -1,1 +1,0 @@
-En aquesta pàgina es troba tota la informació sobre els scripts.(Creat per Josep Espinós Barber).
