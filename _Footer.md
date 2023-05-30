@@ -17,4 +17,3 @@ sudo apt-get remove slapd
 
 # Eliminar tots els fitxers al directori actual
 sudo rm -rf ./*
-
