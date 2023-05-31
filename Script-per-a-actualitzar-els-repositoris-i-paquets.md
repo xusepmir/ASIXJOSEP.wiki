@@ -17,7 +17,7 @@ sudo apt-get update
 sudo apt-get -y upgrade
 
     echo "-----------------------------------------------------" >> $archivo
-    echo "Els repositoris han sigut actualizats per (CN=$dc1)($current_date)" >> $archivo
+    echo "Els repositoris han sigut actualizats per (CN=$cn)($current_date)" >> $archivo
     echo "-----------------------------------------------------" >> $archivo
   
     Valor=0
@@ -26,7 +26,7 @@ sudo apt-get -y upgrade
                 
             
     echo "-----------------------------------------------------" >> $archivo
-    echo "Els repositoris no s'han pogut actualitzar (CN=$dc1)($current_date)" >> $archivo
+    echo "Els repositoris no s'han pogut actualitzar (CN=$cn)($current_date)" >> $archivo
     echo "-----------------------------------------------------" >> $archivo
 
      Valor=1
