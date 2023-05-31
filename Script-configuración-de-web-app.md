@@ -40,13 +40,13 @@
       </div>
     </div>
 
-    <?php
+   // <?php
     // Ejecutar el script actualitzar.sh utilizando shell_exec()
     $output = shell_exec('sudo cat config.txt');
 
     // Mostrar la salida en una ventana emergente
     echo "<pre>$output</pre>";
-    ?>
+    // ?>
 
     <br>
     <br>
@@ -129,7 +129,7 @@
 </div>
 </form>
 
-<?php
+ //<?php
 if ($_SERVER["REQUEST_METHOD"] == "POST") {
     $cn = $_POST["cn"];
     $dc = $_POST["dc"];
@@ -149,7 +149,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
         echo "El comando se ejecutó correctamente.";
     }
 }
-?>
+ //?>
 
 # PART EN BASH
 # ---------------------------------------------------------------------
