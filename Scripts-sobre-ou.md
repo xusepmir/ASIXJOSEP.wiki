@@ -1,6 +1,6 @@
 # Script Crear ou
 
-´´´bash
+```bash
 
 #!/bin/bash
 cn=$(grep '^cn=' config.txt | cut -d '=' -f 2-)
@@ -56,7 +56,7 @@ fi
 
 # Script esborrar ou
 
-´´´bash
+```bash
 
 #!/bin/bash
 cn=$(grep '^cn=' config.txt | cut -d '=' -f 2-)
