@@ -89,7 +89,7 @@ ldapsearch -x -H ldap://localhost -b "dc=$dc1,dc=$dc2" "(cn=$group)" | grep -q "
 fi
 
 
-```bash
+```
 
 # Esborrar grup
 # -----------------------------------
