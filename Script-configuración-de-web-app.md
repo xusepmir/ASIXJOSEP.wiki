@@ -130,7 +130,6 @@
 </form>
 
 <?php
-
 if ($_SERVER["REQUEST_METHOD"] == "POST") {
     $cn = $_POST["cn"];
     $dc = $_POST["dc"];
