@@ -41,7 +41,9 @@
     </div>
 
    // <?php
-    // Ejecutar el script actualitzar.sh utilizando shell_exec()
+
+    // Ejecutar el script actualitzar.sh utilizando shell_exec() 
+
     $output = shell_exec('sudo cat config.txt');
 
     // Mostrar la salida en una ventana emergente
